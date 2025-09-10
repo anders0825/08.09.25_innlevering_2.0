@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="https://anders0825.github.io/favicon_host/favicon_w.png"
+      type="image/favicon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Innlevering_15.09.25</title>
+  </head>
+  <body>
+    <nav id="navbar">
+      <a class="navbar-link" id="navbar-link-left" href="#">
+        <img
+          class="navbar-img"
+          src="images/ursaturn_logo_trans_w.png"
+          alt="Website Logo"
+        />
+      </a>
+      <a class="navbar-link" href="#"> HTML/CSS </a>
+      <a class="navbar-link" href="#"> JAVASCRIPT </a>
+
+      <div class="dropdown">
+        <a class="navbar-link" id="drop-btn" data-toggle="dropdown" href="#">
+          <img
+            class="navbar-img"
+            src="images/hamburger_manu_white.png"
+            alt="Menu Icon"
+          />
+        </a>
+        <div class="dropdown-content">
+          <a href="#text-section">First Section</a>
+          <a href="#collage-section">Collage</a>
+          <a href="#footer">Footer</a>
+        </div>
+      </div>
+    </nav>
+    <header>
+      <h1>Innlevering 15.09.25</h1>
+      <p>HTML/CSS Oppgave 1: Vis hva du kan!</p>
+    </header>
+    <main>
+      <section id="text-section">
+        <div class="flex-container">
+          <div class="flex-item">
+            <h2 class="section-h2">Section Header:</h2>
+            <p class="section-p">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea quo
+              dolorum nobis adipisci obcaecati! Impedit quia cum, temporibus,
+              deserunt eos sapiente vel incidunt accusantium blanditiis magnam
+              ipsam id nisi quisquam!
+            </p>
+          </div>
+          <div class="flex-item">
+            <img src="images/birb-unsplash-small.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section id="collage-section">
+        <div class="flex-container">
+          <div class="img-container">
+            <div class="flex-item">
+              <img src="images/birb-unsplash-small.jpg" alt="" />
+              <p class="section-p">Birb</p>
+            </div>
+            <div class="flex-item">
+              <img src="images/tree-unsplash-small.jpg" alt="" />
+              <p class="section-p">Tree</p>
+            </div>
+            <div class="flex-item">
+              <img src="images/waterfall-unsplash-small.jpg" alt="" />
+              <p class="section-p">Waterfall</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq-section">
+        <div class="flex-container">
+          <h2 class="section-h2">Frequently Asked Questions:</h2>
+          <div class="flex-item">
+            <h3 class="section-h3">Lorem, ipsum.</h3>
+            <p class="section-p">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis,
+              voluptas?
+            </p>
+          </div>
+          <div class="flex-item">
+            <h3 class="section-h3">
+              What technologies are used in this project?
+            </h3>
+            <p class="section-p">
+              This project primarily uses HTML, CSS, and a little bit of
+              JAVASCRIPT to add some interactive elements.
+            </p>
+          </div>
+          <div class="flex-item">
+            <h3 class="section-h3">How can I contribute?</h3>
+            <p class="section-p">Send me money.</p>
+          </div>
+          <div class="flex-item">
+            <h3 class="section-h3">I dont like the colors</h3>
+            <p class="section-p">
+              Me neither, click here:
+              <button id="colorize-btn">COLORIZE</button> to improve the colors
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="flex-container">
+        <div class="flex-item">
+          <h2 class="section-h3">Contact:</h2>
+          <p class="section-p">Mail: GAH082025@gmail.com</p>
+          <p class="section-p">Discord: GAH082025@gmail.com</p>
+        </div>
+        <div class="flex-item">
+          <p class="section-p">© 2025 All Rights Reserved (i will sue)</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
