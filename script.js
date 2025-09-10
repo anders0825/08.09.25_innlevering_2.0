@@ -1,21 +1,21 @@
 const documentRoot = document.documentElement;
 const colorBtn = document.getElementById("colorize-btn");
 
-let lastScrollY = window.scrollY;
-const navbar = document.getElementById("navbar");
+// let lastScrollY = window.scrollY;
+// const navbar = document.getElementById("navbar");
 
-window.addEventListener("scroll", () => {
-  hideNavbar();
-});
+// window.addEventListener("scroll", () => {
+//   hideNavbar();
+// });
 
-function hideNavbar() {
-  if (window.scrollY > lastScrollY) {
-    navbar.style.top = "-70px";
-  } else {
-    navbar.style.top = "0";
-  }
-  lastScrollY = window.scrollY;
-}
+// function hideNavbar() {
+//   if (window.scrollY > lastScrollY) {
+//     navbar.style.top = "-70px";
+//   } else {
+//     navbar.style.top = "0";
+//   }
+//   lastScrollY = window.scrollY;
+// }
 
 colorBtn.addEventListener("click", () => {
   toggleTheme();
