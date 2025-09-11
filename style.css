@@ -18,9 +18,6 @@ SOFT MONOCROME:
 --jet: #403b39ff;
 --ebony: #555c53ff;
 --ash-gray: #b0c4b1ff;
-
-
-
 */
 
 :root {
@@ -29,6 +26,20 @@ SOFT MONOCROME:
   --bg2: #dde9e9;
   --navbar: #426e6f;
   --alter: #212324;
+}
+
+.dark {
+  --primary: #212324;
+  --secondary: #eeecea;
+  --bg2: #3b3d3d;
+  --navbar: grey;
+}
+
+.green-pink {
+  --primary: #404540ff;
+  --secondary: #eb7789ff;
+  --bg2: #3c3f3bff;
+  --navbar: #eb7789ff;
 }
 
 html {
@@ -64,7 +75,8 @@ body {
   justify-content: flex-end;
   align-items: center;
 
-  /* transition: top 0.3s ease; */
+  /* adds a smooth animation when the navbar hides */
+  transition: top 0.3s ease;
 }
 
 .navbar-img {
@@ -126,19 +138,19 @@ body {
 }
 /* NAVBAR-END */
 
-header {
+#header {
   width: 100svw;
   padding: 50px;
 }
 
-header h1 {
+#header h1 {
   font-weight: 700;
   text-align: center;
   padding: 20px;
   font-size: 30px;
 }
 
-header p {
+#header p {
   text-align: center;
   font-size: 18px;
 }
