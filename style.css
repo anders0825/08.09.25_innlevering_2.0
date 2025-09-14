@@ -1,23 +1,25 @@
 /* Colors
 
 SOFT MONOCROME:
+    Soft White  #eeecea
+    Light Gray  #888887
+    Gray        #555656
+    Dark Gray   #3B3D3D
+    Soft Black  #212324
 
-  Soft White  #eeecea
-  Light Gray  #888887
-  Gray        #555656
-  Dark Gray   #3B3D3D
-  Soft Black  #212324
 
-  soft bluegreen: #426e6f
-  soft white: #FBFFFF
-  soft lightblue: #DDe9e9
-  soft lightgreen: #346f6f
+  Sea Theme:
+    soft bluegreen: #426e6f
+    soft white: #FBFFFF
+    soft lightblue: #DDe9e9
+    soft lightgreen: #346f6f
 
-  Forbidden Theme
---cherry-blossom-pink: #e2a7b0ff;
---jet: #403b39ff;
---ebony: #555c53ff;
---ash-gray: #b0c4b1ff;
+  Forbidden Theme:
+    --cherry-blossom-pink: #e2a7b0ff;
+    --jet: #403b39ff;
+    --ebony: #555c53ff;
+    --ash-gray: #b0c4b1ff;
+
 */
 
 :root {
@@ -107,6 +109,10 @@ body {
   background: var(--primary);
 }
 
+#navbar-link-left:hover img {
+  filter: invert(100%);
+}
+
 /* Content is Hidden by defualt(display: none) */
 .dropdown-content {
   display: none;
@@ -135,6 +141,10 @@ body {
 /* On hover, Dropdown becomes visable */
 .dropdown:hover .dropdown-content {
   display: block;
+}
+
+.dropdown:hover img {
+  filter: invert(100%);
 }
 /* NAVBAR-END */
 
